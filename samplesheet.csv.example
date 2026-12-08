@@ -1,0 +1,9 @@
+sample_id,sra_accession,cell_line,condition,strandedness,fastq_1,fastq_2
+N61311_untreated,SRR1039508,N61311,untreated,unstranded,data/raw/SRR1039508_1.fastq.gz,data/raw/SRR1039508_2.fastq.gz
+N61311_dexamethasone,SRR1039509,N61311,dexamethasone,unstranded,data/raw/SRR1039509_1.fastq.gz,data/raw/SRR1039509_2.fastq.gz
+N052611_untreated,SRR1039512,N052611,untreated,unstranded,data/raw/SRR1039512_1.fastq.gz,data/raw/SRR1039512_2.fastq.gz
+N052611_dexamethasone,SRR1039513,N052611,dexamethasone,unstranded,data/raw/SRR1039513_1.fastq.gz,data/raw/SRR1039513_2.fastq.gz
+N080611_untreated,SRR1039516,N080611,untreated,unstranded,data/raw/SRR1039516_1.fastq.gz,data/raw/SRR1039516_2.fastq.gz
+N080611_dexamethasone,SRR1039517,N080611,dexamethasone,unstranded,data/raw/SRR1039517_1.fastq.gz,data/raw/SRR1039517_2.fastq.gz
+N061011_untreated,SRR1039520,N061011,untreated,unstranded,data/raw/SRR1039520_1.fastq.gz,data/raw/SRR1039520_2.fastq.gz
+N061011_dexamethasone,SRR1039521,N061011,dexamethasone,unstranded,data/raw/SRR1039521_1.fastq.gz,data/raw/SRR1039521_2.fastq.gz

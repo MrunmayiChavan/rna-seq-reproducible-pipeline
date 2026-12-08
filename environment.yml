@@ -1,0 +1,31 @@
+name: rnaseq-reproducible-pipeline
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.11.9
+  - nextflow=24.04.4
+  - fastqc=0.12.1
+  - fastp=0.23.4
+  - hisat2=2.2.1
+  - samtools=1.20
+  - subread=2.0.6
+  - multiqc=1.23
+  - pandas=2.2.2
+  - pyyaml=6.0.2
+  - jinja2=3.1.4
+  - pytest=8.3.2
+  - r-base=4.3.3
+  - r-optparse=1.7.5
+  - r-ggplot2=3.5.1
+  - r-ggrepel=0.9.5
+  - r-pheatmap=1.0.12
+  - r-rcolorbrewer=1.1_3
+  - r-dplyr=1.1.4
+  - r-readr=2.1.5
+  - r-jsonlite=1.8.8
+  - bioconductor-deseq2=1.42.0
+  - bioconductor-apeglm=1.24.0
+  - bioconductor-fgsea=1.28.0
+  - r-msigdbr=7.5.1

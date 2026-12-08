@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this workflow or accompanying scripts, please cite it using the metadata below."
+type: software
+title: "rna-seq-reproducible-pipeline: Nextflow DSL2 Bulk RNA-Seq Differential Expression and GSEA Workflow"
+version: 0.1.0
+date-released: "2026-12-07"
+license: MIT
+# TODO: Confirm and replace author-information placeholders before public release.
+authors:
+  - family-names: "<AUTHOR_FAMILY_NAME_REQUIRED>"
+    given-names: "<AUTHOR_GIVEN_NAME_REQUIRED>"
+keywords:
+  - bioinformatics
+  - rna-seq
+  - nextflow
+  - deseq2
+  - gsea
+  - reproducibility
+  - transcriptomics
+references:
+  - type: article
+    title: "RNA-Seq Transcriptome Profiling Identifies CRISPLD2 as a Glucocorticoid Responsive Gene that Modulates Cytokine Function in Airway Smooth Muscle Cells"
+    authors:
+      - family-names: "Himes"
+        given-names: "Blanca E."
+    journal: "PLOS ONE"
+    year: 2014
+    volume: 9
+    issue: 6
+    pages: "e99625"
+    doi: "10.1371/journal.pone.0099625"

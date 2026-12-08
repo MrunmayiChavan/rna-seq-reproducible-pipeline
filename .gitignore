@@ -1,0 +1,58 @@
+# Nextflow work and execution artefacts
+work/
+.nextflow*
+trace*.txt
+timeline*.html
+report*.html
+dag*.svg
+dag*.dot
+
+# Raw and processed genomic data (never commit large sequencing files)
+data/raw/
+data/reference/
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.bam.bai
+*.sam
+*.cram
+*.fa
+*.fna
+*.fasta
+*.gtf
+*.gff
+*.gff3
+*.ht2
+*.sra
+
+# Pipeline output directories (keep README.md only)
+results/*
+!results/README.md
+figures/*.png
+figures/*.pdf
+figures/*.svg
+
+# Python environments and caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# R artefacts
+.Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
+
+# Containers and OS files
+*.sif
+*.img
+.DS_Store
+Thumbs.db
+.env
